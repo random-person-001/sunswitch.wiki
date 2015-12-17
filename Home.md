@@ -28,3 +28,7 @@ Command line stuff included with sunswitch:
     -  --help, ............ -h ..  display some help text
   * Notes:
     -  if no option is specified, --settings is assumed
+
+***
+
+Installing sunswitch from a git-cloned repository and building the package will install an extranious file named ".git" into your root directory.  Sorry.
