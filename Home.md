@@ -7,7 +7,7 @@ Command line stuff included with sunswitch:
   * Notes: 
      -  will quit if the setting to run in the background in the settings is set to false
 
-![sunswitch-settings](blob:https%3A//drive.google.com/997c292e-8f87-4484-995d-57ae40c74206)
+![sunswitch-settings](http://s9.postimg.org/c5dm18ny7/sunswitch_settings.png)
 * sunswitch-settings  -  run the settings dialouge
   * Options:
     -  [none currently]
