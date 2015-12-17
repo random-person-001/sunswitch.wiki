@@ -1,5 +1,12 @@
 Welcome to the sunswitch wiki!
 
+Sunswitch is a program that changes your desktop to reflect the latest photos of the sun from NASA's [SDO](http://sdo.gsfc.nasa.gov/mission/) satellite, like [these](http://sdo.gsfc.nasa.gov/data/)!  
+
+
+
+![sunswitch-settings](http://s9.postimg.org/c5dm18ny7/sunswitch_settings.png)
+
+
 Command line stuff included with sunswitch:
 * sunswitch-background  -  run sunswitch in the background to check the NASA photos.  
   * Options:
@@ -7,7 +14,6 @@ Command line stuff included with sunswitch:
   * Notes: 
      -  will quit if the setting to run in the background in the settings is set to false
 
-![sunswitch-settings](http://s9.postimg.org/c5dm18ny7/sunswitch_settings.png)
 * sunswitch-settings  -  run the settings dialouge
   * Options:
     -  [none currently]
