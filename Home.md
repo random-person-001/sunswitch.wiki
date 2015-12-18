@@ -44,5 +44,4 @@ run a sunswitch something
     -  if no option is specified, --settings is assumed
 
 ***
-
-Installing sunswitch from a git-cloned repository and building the package will install an extranious file named ".git" into your root directory.  Sorry.
+If you find any bugs, please report them.
