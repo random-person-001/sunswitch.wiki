@@ -15,8 +15,9 @@ to change the file ownership, and then make it an installable debian package wit
 >dpkg --build sunswitch-master
 
 That's it!  Just open the sunswitch-master.deb package that was created and proceed onwards!
-If you had problems trying to install or run sunswitch, you should make sure you have cv2 installed.  In a terminal, type:
+If you had problems trying to install or run sunswitch, you should make sure you have pip and cv2 installed.  In a terminal, type:
 >sudo apt-get install python-pip
+Then:
 >pip install cv2
 And try again.
 
