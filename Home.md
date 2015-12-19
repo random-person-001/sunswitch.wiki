@@ -8,7 +8,7 @@ Sunswitch is a program that changes your desktop to reflect the latest photos of
 ![sunswitch-settings](http://s9.postimg.org/c5dm18ny7/sunswitch_settings.png)
 
 ##Installation
-After downloading the zip, you should navigate to the directory 'sunswitch-master' is in (probably Downloads) and run:
+After downloading the zip from here, you should navigate to the directory where you extracted 'sunswitch-master' to (probably Downloads) and run in the terminal (ctrl+alt+T):
 >sudo chown -R root:root sunswitch-master
 
 to change the file ownership, and then make it an installable debian package with:
