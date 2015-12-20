@@ -33,7 +33,7 @@ run sunswitch in the background to check the NASA photos.
      -  will quit if the setting to run in the background in the settings is set to false
 
 ###sunswitch-settings
-run the settings dialouge
+run the graphical settings dialouge
   * Options:
     -  [none currently]
   * Notes:
