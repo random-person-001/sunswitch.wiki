@@ -28,4 +28,6 @@ And try the dpkg build again.
 
 
 ***
+ [Here](https://github.com/random-person-001/sunswitch/wiki/Command-Line) are the command line options if you want.   
+
 If you find any bugs, please report them.
