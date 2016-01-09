@@ -1,6 +1,6 @@
 #Sunswitch
-Welcome to the sunswitch wiki!
-
+Welcome to the sunswitch wiki!      
+      
 ##About
 Sunswitch is a program that changes your desktop to reflect the latest sweet photos of the sun from NASA's [SDO](http://sdo.gsfc.nasa.gov/mission/) satellite, like [these](http://sdo.gsfc.nasa.gov/data/)!  
 
@@ -16,10 +16,15 @@ to change the file ownership, and then make it an installable debian package wit
 >dpkg --build sunswitch-master
 
 That's it!  Just open the sunswitch-master.deb package that was created and proceed onwards!
-If you had problems trying to install or run sunswitch, you should make sure you have pip and cv2 installed.  In a terminal, type:
->sudo apt-get install python-opencv
 
-And try again.
+## If You Had Problems...
+If you had problems trying to install or run sunswitch, you should make sure you have pip and cv2 installed.  In a terminal, type:
+>sudo apt-get install python-opencv python-pip
+
+You can also then try:
+>pip install cv2
+
+And try the dpkg build again.
 
 
 ***
