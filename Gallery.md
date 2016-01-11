@@ -1,3 +1,7 @@
+## Gallery  -  _Check it out!_
+
+
+![Later, with default settings (I think)](http://s2.postimg.org/isdjz3d15/sun_1.png)
 
 ![193 (yellow) no date](http://s24.postimg.org/o22muvdp1/full_2.png)
 
@@ -15,3 +19,6 @@
 
 ![131 (blue) with date](http://s24.postimg.org/z5m90gyz9/full_1.png)
 
+![Sunswitch settings dialogue](http://s23.postimg.org/mh1cz7kt7/sunswitchy2.png)
+
+![sunswitch-settings](http://s9.postimg.org/c5dm18ny7/sunswitch_settings.png)
