@@ -4,7 +4,8 @@ Welcome to the sunswitch wiki!
 ##About
 Sunswitch is a program that changes your desktop to reflect the latest sweet photos of the sun from NASA's [SDO](http://sdo.gsfc.nasa.gov/mission/) satellite, like [these](http://sdo.gsfc.nasa.gov/data/)!  
 
-##Screenshot
+##Screenshots
+(also see the [Gallery](https://github.com/random-person-001/sunswitch/wiki/Gallery))
 ![Sunswitch settings dialogue](http://s23.postimg.org/mh1cz7kt7/sunswitchy2.png)
 ![sunswitch-settings](http://s9.postimg.org/c5dm18ny7/sunswitch_settings.png)
 
