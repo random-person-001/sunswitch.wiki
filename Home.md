@@ -11,19 +11,23 @@ Sunswitch is a program that changes your desktop to reflect the latest sweet pho
 
 ##Installation
 After downloading the zip from here, you should navigate to the directory where you extracted 'sunswitch-master' to (probably Downloads) and run in the terminal (ctrl+alt+T):
->sudo chown -R root:root sunswitch-master
+
+`sudo chown -R root:root sunswitch-master`
 
 to change the file ownership, and then make it an installable debian package with:
->dpkg --build sunswitch-master
+
+`dpkg --build sunswitch-master`
 
 That's it!  Just open the sunswitch-master.deb package that was created and proceed onwards!
 
 ### If You Had Problems...
 If you had problems trying to install or run sunswitch, you should make sure you have pip and cv2 installed.  In a terminal, type:
->sudo apt-get install python-opencv python-pip
+
+`sudo apt-get install python-opencv python-pip`
 
 You can also then try:
->pip install cv2
+
+`pip install cv2`
 
 And try the dpkg build again.
 
